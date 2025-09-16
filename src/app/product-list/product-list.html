@@ -1,0 +1,43 @@
+<form class="d-flex my-2 my-lg-0" (submit)="$event.preventDefault();">
+  <input
+    [(ngModel)]="searchTerm"
+    name="search"
+    class="form-control me-sm-2"
+    type="text"
+    placeholder="Search"
+  />
+  <button
+    class="btn btn-outline-success my-2 my-sm-0"
+    type="submit"
+  >
+    Search
+  </button>
+</form>
+<div class="products-section py-5">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-5 text-black">📦 Our Products</h2>
+
+    <table class="table table-dark table-hover text-center align-middle shadow-lg rounded overflow-hidden">
+      <thead>
+        <tr>
+          <th scope="col">Product Name</th>
+          <th scope="col">Price</th>
+          <th scope="col">Stock</th>
+          <th scope="col">   </th>
+        </tr>
+      </thead>
+      <tbody>
+  <tr *ngFor="let product of filteredProducts">
+          <td class="fw-bold">{{ product.name }}</td>
+          <td>₱{{ product.price }}</td>
+          <td>{{product.stock}}</td>
+          <td>
+            <button class="btn btn-primary btn-sm px-3" routerLink="/cart">
+              Add to Cart
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
