@@ -37,7 +37,11 @@
     "@angular/forms": "^20.1.0",
     "@angular/platform-browser": "^20.1.0",
     "@angular/router": "^20.1.0",
+<<<<<<< HEAD
 >>>>>>> 83f68d6 (initial commit)
+=======
+    "bootstrap": "^5.3.8",
+>>>>>>> 0f7b501 (First commit - Angular project)
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <div class="cart-section py-5">
 	<div class="container">
@@ -20,3 +21,22 @@
 	</div>
 </div>
 
+=======
+<div class="cart-container">
+  <h5>Your Cart</h5>
+
+  <ul class="list-group mb-3" *ngIf="cart.length > 0; else emptyCart">
+    <li class="list-group-item d-flex justify-content-between align-items-center"
+        *ngFor="let item of cart">
+      {{ item.name }} (x{{ item.quantity }})
+      <span>₱{{ item.price * item.quantity }}</span>
+    </li>
+  </ul>
+
+  <ng-template #emptyCart>
+    <p class="text-muted">Cart is empty</p>
+  </ng-template>
+
+  <h6>Total: ₱{{ getTotal() }}</h6>
+</div>
+>>>>>>> 0f7b501 (First commit - Angular project)

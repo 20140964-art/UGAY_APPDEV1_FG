@@ -1,0 +1,22 @@
+.cart-container {
+  position: fixed;
+  top: 100px;       /* below navbar */
+  right: 20px;      /* stick to right */
+  width: 280px;     /* wider sidebar */
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 15px;
+  z-index: 1000;
+}
+
+.cart-container h5 {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.cart-container ul {
+  max-height: 250px;
+  overflow-y: auto;
+}

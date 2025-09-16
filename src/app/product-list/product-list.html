@@ -6,6 +6,7 @@
     type="text"
     placeholder="Search"
   />
+<<<<<<< HEAD
   <button
     class="btn btn-outline-success my-2 my-sm-0"
     type="submit"
@@ -13,6 +14,13 @@
     Search
   </button>
 </form>
+=======
+  <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
+    Search
+  </button>
+</form>
+
+>>>>>>> 0f7b501 (First commit - Angular project)
 <div class="products-section py-5">
   <div class="container">
     <h2 class="fw-bold text-center mb-5 text-black">📦 Our Products</h2>
@@ -23,6 +31,7 @@
           <th scope="col">Product Name</th>
           <th scope="col">Price</th>
           <th scope="col">Stock</th>
+<<<<<<< HEAD
           <th scope="col">   </th>
         </tr>
       </thead>
@@ -33,6 +42,18 @@
           <td>{{product.stock}}</td>
           <td>
             <button class="btn btn-primary btn-sm px-3" routerLink="/cart">
+=======
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let product of filteredProducts">
+          <td class="fw-bold">{{ product.name }}</td>
+          <td>₱{{ product.price }}</td>
+          <td>{{ product.stock }}</td>
+          <td>
+            <button class="btn btn-primary btn-sm px-3" (click)="onAdd(product)">
+>>>>>>> 0f7b501 (First commit - Angular project)
               Add to Cart
             </button>
           </td>
